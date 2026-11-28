@@ -1,0 +1,20 @@
+[
+  {
+    "evidence_id": "EVD001",
+    "case_id": "CASE001",
+    "original_filename": "sample1.txt",
+    "file_path": "sample_evidence/sample1.txt",
+    "file_size": 123,
+    "sha256_hash": "d75bb160214341d49ecc4a83d05ebae882f2af5b99cfd09415ee7661673dd300",
+    "registered_at": "2026-11-28 13:50:19"
+  },
+  {
+    "evidence_id": "EVD002",
+    "case_id": "CASE001",
+    "original_filename": "sample2.txt",
+    "file_path": "sample_evidence/sample2.txt",
+    "file_size": 142,
+    "sha256_hash": "c04a94c59e4983253e41a2f5ee16bf05465e078982f1c671dbce041d71f72db8",
+    "registered_at": "2026-11-28 13:50:19"
+  }
+]

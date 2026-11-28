@@ -1,0 +1,3 @@
+This is digital evidence sample 3: USB device connection record.
+2026-11-28 09:25:42 INFO device=/dev/sdb1 serial=SN-998877-X mounted=true
+

@@ -1,0 +1,18 @@
+======================================================================
+DIGITAL EVIDENCE CHAIN-OF-CUSTODY REPORT
+(Administrative Prototype - Not a Forensic Acquisition Tool)
+======================================================================
+Evidence ID       : EVD001
+Case ID           : CASE001
+Submitted By      : Rahul (IT Security)
+Case Description  : Server login and firewall alert export
+Original Filename : sample1.txt
+File Size (bytes) : 123
+SHA-256 Hash      : d75bb160214341d49ecc4a83d05ebae882f2af5b99cfd09415ee7661673dd300
+Registered At     : 2026-11-28 13:50:19
+----------------------------------------------------------------------
+Custody Transfer History (3 events, append-only):
+  1. [2026-11-28 13:50:19] Rahul -> Amit (Purpose: Initial submission)
+  2. [2026-11-28 13:50:19] Amit -> Suresh (Purpose: Examination)
+  3. [2026-11-28 13:50:19] Suresh -> Priya (Purpose: Review)
+======================================================================
