@@ -1,10 +1,12 @@
 # Digital Evidence Intake and Chain-of-Custody Register
 
-An administrative prototype in Python (standard library only) for registering cases, recording evidence items with SHA-256 hashes, and maintaining an append-only chain-of-custody log.
+An administrative prototype in Python (standard library only) for registering cases, recording evidence items with SHA-256 hashes, and maintaining an append-only chain-of-custody log via the CLI.
 
 > **Disclaimer**: This is an administrative prototype using sample files only—not a forensic acquisition tool and not a substitute for validated procedures.
 
-## Folder Structure
+---
+
+## 1. Project Structure
 
 - `main.py` — Interactive console menu (options 1–10)
 - `case_manager.py` — Case registration and search
@@ -20,15 +22,49 @@ An administrative prototype in Python (standard library only) for registering ca
 - `screenshots/` — Folder for demonstration screenshots
 - `AI_Verification_Log.md` — Verification of the 9 memo claims and viva Q&A
 
-## How to Run
+---
 
-Start the interactive menu:
+## 2. How to Run from CLI
+
+Open your terminal in the `Digital-Evidence-Register` directory:
+
 ```bash
+cd Digital-Evidence-Register
 python3 main.py
 ```
 
-Run the 8 automated tests:
+### Interactive Menu Options (`1`–`10`)
+
+1. **Register New Case** — Enter a unique Case ID (e.g., `CASE002`), submitter name/department, and description.
+2. **Register Evidence** — Enter a unique Evidence ID (e.g., `EVD003`), existing Case ID, and file path (e.g., `sample_evidence/sample3.txt`). Automatically records file size and SHA-256 hash.
+3. **Calculate SHA-256 Hash** — Enter any file path to compute its current SHA-256 digest.
+4. **Record Custody Transfer** — Enter Evidence ID, giver, receiver, and purpose. Appends a new timestamped event without overwriting earlier ones.
+5. **Search Case by Case ID** — Look up a registered case.
+6. **Search Evidence by Evidence ID** — Look up an evidence item and its recorded SHA-256 hash.
+7. **Generate Custody Report** — Prints the full chain-of-custody report for an Evidence ID and saves it to `reports/custody_report.txt`.
+8. **View All Cases** — Lists all registered cases.
+9. **View All Evidence** — Lists all registered evidence items.
+10. **Exit** — Closes the application.
+
+---
+
+## 3. Running Automated Tests (CLI)
+
+Run all 8 `unittest` test cases:
+
 ```bash
 python3 -m unittest discover -s tests -v
 ```
 
+---
+
+## 4. Managing the Project with Git (CLI)
+
+Check status, stage changes, commit, and push to GitHub:
+
+```bash
+git status
+git add .
+git commit -m "Describe your change"
+git push
+```
