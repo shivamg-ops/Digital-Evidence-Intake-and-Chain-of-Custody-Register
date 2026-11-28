@@ -22,5 +22,11 @@
     "received_at": "2026-11-28 15:20:57",
     "submitted_by": "Arjun (Network Ops)",
     "description": "Suspicious outbound firewall traffic review"
+  },
+  {
+    "case_id": "case006",
+    "received_at": "2026-11-28 15:55:56",
+    "submitted_by": "ShuvamAi",
+    "description": "Testing1"
   }
 ]

@@ -68,3 +68,17 @@ git add .
 git commit -m "Describe your change"
 git push
 ```
+
+---
+
+## 5. Screenshots
+
+### Screenshot 1
+![Screenshot 1](screenshots/1.png)
+
+### Screenshot 2
+![Screenshot 2](screenshots/2.png)
+
+### Screenshot 3
+![Screenshot 3](screenshots/3.png)
+
