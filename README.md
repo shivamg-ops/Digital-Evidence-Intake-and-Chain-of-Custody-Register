@@ -71,14 +71,37 @@ git push
 
 ---
 
-## 5. Screenshots
+
+## 5. Sample Data Overview (`data/` & `reports/`)
+
+The project comes pre-populated with sample records so you can test search, custody history, and report generation immediately:
+
+- **`data/cases.json`**:
+  - `CASE001` — `Rahul (IT Security)`: _Server login and firewall alert export_
+  - `CASE002` — `Neha (Cyber Crime Cell)`: _Unauthorized USB device mount investigation_
+  - `CASE003` — `Arjun (Network Ops)`: _Suspicious outbound firewall traffic review_
+- **`data/evidence.json`**:
+  - `EVD001` (`CASE001`) — `sample_evidence/sample1.txt` (with byte size and SHA-256 hash)
+  - `EVD002` (`CASE001`) — `sample_evidence/sample2.txt`
+  - `EVD003` (`CASE002`) — `sample_evidence/sample3.txt`
+- **`data/custody.json`** (append-only transfer log):
+  - `EVD001`: `Rahul -> Amit` (Initial submission), `Amit -> Suresh` (Examination), `Suresh -> Priya` (Review)
+  - `EVD003`: `Neha -> Vikram` (Initial intake), `Vikram -> Ananya` (USB log analysis)
+- **`reports/custody_report.txt`**:
+  - Formatted chain-of-custody report generated for `EVD001`.
+
+---
+
+## 6. Screenshots
 
 ### Screenshot 1
+
 ![Screenshot 1](screenshots/1.png)
 
 ### Screenshot 2
+
 ![Screenshot 2](screenshots/2.png)
 
 ### Screenshot 3
-![Screenshot 3](screenshots/3.png)
 
+![Screenshot 3](screenshots/3.png)
