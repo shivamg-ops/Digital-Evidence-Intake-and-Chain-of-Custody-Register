@@ -16,5 +16,14 @@
     "file_size": 142,
     "sha256_hash": "c04a94c59e4983253e41a2f5ee16bf05465e078982f1c671dbce041d71f72db8",
     "registered_at": "2026-11-28 13:50:19"
+  },
+  {
+    "evidence_id": "EVD003",
+    "case_id": "CASE002",
+    "original_filename": "sample3.txt",
+    "file_path": "sample_evidence/sample3.txt",
+    "file_size": 140,
+    "sha256_hash": "94ecb845f0331d838a55a50d5e17dc33ada73f1ae1fcfac542df04ccc4196e4d",
+    "registered_at": "2026-11-28 15:20:57"
   }
 ]

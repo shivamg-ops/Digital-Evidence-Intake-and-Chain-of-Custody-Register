@@ -4,5 +4,23 @@
     "received_at": "2026-11-28 13:50:19",
     "submitted_by": "Rahul (IT Security)",
     "description": "Server login and firewall alert export"
+  },
+  {
+    "case_id": "Case002",
+    "received_at": "2026-11-28 15:19:07",
+    "submitted_by": "Sam",
+    "description": "Laptop hard disk submitted for digital evidence examination."
+  },
+  {
+    "case_id": "CASE002",
+    "received_at": "2026-11-28 15:20:57",
+    "submitted_by": "Neha (Cyber Crime Cell)",
+    "description": "Unauthorized USB device mount investigation"
+  },
+  {
+    "case_id": "CASE003",
+    "received_at": "2026-11-28 15:20:57",
+    "submitted_by": "Arjun (Network Ops)",
+    "description": "Suspicious outbound firewall traffic review"
   }
 ]
